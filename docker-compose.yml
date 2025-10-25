@@ -1,0 +1,12 @@
+services:
+  backend:
+    build: ./carrental-backend
+    ports:
+      - "8081:8081"
+
+  frontend:
+    build: ./carrental-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
